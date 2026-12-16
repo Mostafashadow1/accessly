@@ -33,6 +33,16 @@
   <a href="https://github.com/Mostafashadow1/accessly/blob/main/LICENSE"><img alt="license" src="https://img.shields.io/badge/license-MIT-8b95b7" /></a>
 </p>
 
+<p align="center">
+  <a href="https://accessly.shadow-coding.com/lab">
+    <img
+      src="https://raw.githubusercontent.com/Mostafashadow1/accessly/main/packages/accessly/assets/demo.gif"
+      alt="Accessly Lab demo: the same permission check runs on Laravel and NestJS and explains why it was allowed or denied"
+      width="100%"
+    />
+  </a>
+</p>
+
 ---
 
 <p align="center">

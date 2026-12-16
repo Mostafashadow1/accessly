@@ -31,6 +31,16 @@ Explainable access control for React and Next.js.
   <a href="https://bundlephobia.com/package/accessly">Bundle size</a>
 </p>
 
+<p align="center">
+  <a href="https://accessly.shadow-coding.com/lab">
+    <img
+      src="https://raw.githubusercontent.com/Mostafashadow1/accessly/main/packages/accessly/assets/demo.gif"
+      alt="Accessly Lab demo: the same permission check runs on Laravel and NestJS and explains why it was allowed or denied"
+      width="100%"
+    />
+  </a>
+</p>
+
 ---
 
 <p align="center">
