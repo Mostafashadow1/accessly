@@ -13,11 +13,11 @@
 </p>
 
 <p align="center">
-  <a href="https://accessly-website.vercel.app/"><strong>Website</strong></a>
+  <a href="https://accessly.shadow-coding.com/"><strong>Website</strong></a>
   ·
-  <a href="https://accessly-website.vercel.app/docs">Docs</a>
+  <a href="https://accessly.shadow-coding.com/docs">Docs</a>
   ·
-  <a href="https://accessly-website.vercel.app/lab">Lab</a>
+  <a href="https://accessly.shadow-coding.com/lab">Lab</a>
   ·
   <a href="https://www.npmjs.com/package/accessly">npm</a>
   ·
@@ -345,14 +345,14 @@ export function Product({ user }: { user: BackendUser }) {
 
 The public website is deployed here:
 
-[https://accessly-website.vercel.app/](https://accessly-website.vercel.app/)
+[https://accessly.shadow-coding.com/](https://accessly.shadow-coding.com/)
 
 Useful routes:
 
-- Docs: [https://accessly-website.vercel.app/docs](https://accessly-website.vercel.app/docs)
-- AI prompts: [https://accessly-website.vercel.app/docs/ai](https://accessly-website.vercel.app/docs/ai)
-- Use cases: [https://accessly-website.vercel.app/docs/use-cases](https://accessly-website.vercel.app/docs/use-cases)
-- Lab: [https://accessly-website.vercel.app/lab](https://accessly-website.vercel.app/lab)
+- Docs: [https://accessly.shadow-coding.com/docs](https://accessly.shadow-coding.com/docs)
+- AI prompts: [https://accessly.shadow-coding.com/docs/ai](https://accessly.shadow-coding.com/docs/ai)
+- Use cases: [https://accessly.shadow-coding.com/docs/use-cases](https://accessly.shadow-coding.com/docs/use-cases)
+- Lab: [https://accessly.shadow-coding.com/lab](https://accessly.shadow-coding.com/lab)
 
 ## Monorepo Structure
 

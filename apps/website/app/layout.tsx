@@ -20,7 +20,7 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://accessly-website.vercel.app"),
+  metadataBase: new URL("https://accessly.shadow-coding.com"),
   title: {
     default: "Accessly — Explainable access control for React",
     template: "%s | Accessly",

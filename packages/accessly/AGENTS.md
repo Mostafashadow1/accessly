@@ -83,4 +83,4 @@ export function Toolbar() {
 - Navigation and debug: `filterNavigation`, `formatDecision`, `inspectAccess`.
 - AccessDecision: `{ allowed, reason: "allowed" | "missing_permission" | "missing_flag" | "unknown_permission" | "not_ready" | "invalid_request", requested, matched, missing, checkedFrom }`.
 
-Full docs: https://accessly-website.vercel.app/
+Full docs: https://accessly.shadow-coding.com/

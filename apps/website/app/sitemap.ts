@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { docsPageSlugs } from "@/data/docs-pages";
 
-const SITE_URL = "https://accessly-website.vercel.app";
+const SITE_URL = "https://accessly.shadow-coding.com";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();

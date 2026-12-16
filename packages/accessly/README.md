@@ -20,11 +20,11 @@ Explainable access control for React and Next.js.
 </p>
 
 <p>
-  <a href="https://accessly-website.vercel.app/">Website</a>
+  <a href="https://accessly.shadow-coding.com/">Website</a>
   ·
-  <a href="https://accessly-website.vercel.app/docs">Docs</a>
+  <a href="https://accessly.shadow-coding.com/docs">Docs</a>
   ·
-  <a href="https://accessly-website.vercel.app/lab">Accessly Lab</a>
+  <a href="https://accessly.shadow-coding.com/lab">Accessly Lab</a>
   ·
   <a href="https://www.npmjs.com/package/accessly">npm</a>
   ·
@@ -987,7 +987,7 @@ Useful package links:
 
 - Bundle size: [bundlephobia.com/package/accessly](https://bundlephobia.com/package/accessly)
 - npm package: [npmjs.com/package/accessly](https://www.npmjs.com/package/accessly)
-- Website: [accessly-website.vercel.app](https://accessly-website.vercel.app/)
+- Website: [accessly.shadow-coding.com](https://accessly.shadow-coding.com/)
 
 ## Complete Public API
 

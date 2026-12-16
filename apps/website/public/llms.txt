@@ -84,7 +84,7 @@ export function Toolbar() {
 - AccessDecision: `{ allowed, reason: "allowed" | "missing_permission" | "missing_flag" | "unknown_permission" | "not_ready" | "invalid_request", requested, matched, missing, checkedFrom }`.
 
 ## Links
-- [Website](https://accessly-website.vercel.app/)
+- [Website](https://accessly.shadow-coding.com/)
 - [README](https://github.com/Mostafashadow1/accessly#readme)
 - [npm](https://www.npmjs.com/package/accessly)
 - [Issues](https://github.com/Mostafashadow1/accessly/issues)
